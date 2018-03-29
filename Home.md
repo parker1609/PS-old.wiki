@@ -13,6 +13,8 @@
 - Merge Sort
 - Quick Sort
 
+## 수학
+
 ## 그래프 관련
 
 ## 기타
