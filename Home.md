@@ -7,6 +7,11 @@
 - Sort 함수
 
 ## 정렬
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+- Merge Sort
+- Quick Sort
 
 ## 그래프 관련
 
