@@ -374,7 +374,7 @@ int main() {
 ~~~
 > 결과 <br>a <br>b <br>c <br>d <br>e <br>g
 
-4. 사용자 정의 객체 정렬
+4. 사용자 정의 객체 정렬(Class)
 ~~~
 #include <iostream>
 #include <vector>
@@ -393,7 +393,7 @@ public:
 	}
 };
 
-bool operator <(const Person &a, const Person &b) {
+bool compare(const Person &a, const Person &b) {
 	return a.age < b.age;
 }
 
@@ -403,7 +403,7 @@ int main() {
 	v.push_back(Person("Kangho", 28));
 	v.push_back(Person("Minho", 26));
 	v.push_back(Person("Strange Yun", 25));
-	sort(v.begin(), v.end());
+	sort(v.begin(), v.end(), compare);
 	for (int i = 0; i < v.size(); i++)
 	   cout << v[i].age << ", " << v[i].name << endl;
 
@@ -411,7 +411,45 @@ int main() {
 ~~~
 > 결과 <br>22, MinJi <br>25, Strange Yun <br>26, Minho <br>28, Kangho
 
-5. Pair 정렬
+5. 사용자 정의 객체 정렬(Struct)
+~~~
+#include <iostream>
+#include <vector>
+#include <algorithm>
+#include <string>
+
+using namespace std;
+
+typedef struct _person
+{
+	string name;
+	int age;
+}Person;
+
+bool compare(const Person &a, const Person &b) {
+	return a.age < b.age;
+}
+
+int main() {
+	vector<Person> v;
+	Person person;
+	person.name = "MinJi"; person.age = 22;
+	v.push_back(person);
+	person.name = "Kangho"; person.age = 28;
+	v.push_back(person);
+	person.name = "Minho"; person.age = 26;
+	v.push_back(person);
+	person.name = "Strange Yun"; person.age = 25;
+	v.push_back(person);
+	sort(v.begin(), v.end(), compare);
+	for (int i = 0; i < v.size(); i++)
+		cout << v[i].age << ", " << v[i].name << endl;
+
+}
+~~~
+> 결과 <br>22, MinJi <br>25, Strange Yun <br>26, Minho <br>28, Kangho
+
+6. Pair 정렬
 ~~~
 #include <iostream>
 #include <vector>
