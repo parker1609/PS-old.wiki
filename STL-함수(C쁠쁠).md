@@ -70,6 +70,8 @@ if (a.find("World") != string::npos) {
 </code></pre>
 - 지정한 문자열이 발견된 첫 위치를 반환한다.
 
+***
+
 ## Vector 함수
 
 ### 정의
@@ -235,6 +237,8 @@ if (a.find("World") != string::npos) {
 </tbody>
 </table>
 
+***
+
 ## Pair 함수
 
 ### 정의
@@ -279,6 +283,8 @@ template <typename T1, typename T2> struct pair;
 </tr>
 </tbody>
 </table>
+
+***
 
 ## Sort 함수
 
